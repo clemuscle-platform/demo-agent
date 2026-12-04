@@ -29,3 +29,8 @@ def test_index_escapes_html():
     r = client.get("/")
     assert r.status_code == 200
     assert "<script" not in r.text.lower()
+
+
+def test_bonjour():
+    assert client.get("/api/bonjour").json() == {"message": "Bonjour, monde !"}
+    assert client.get("/api/bonjour", params={"nom": "Clément"}).json() == {"message": "Bonjour, Clément !"}

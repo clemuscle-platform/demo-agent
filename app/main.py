@@ -52,6 +52,12 @@ def info() -> dict:
     }
 
 
+@app.get("/api/bonjour")
+def bonjour(nom: str = "monde") -> dict:
+    """Salutation : route ajoutée par un agent pour tester la livraison de bout en bout."""
+    return {"message": f"Bonjour, {nom[:50]} !"}
+
+
 class ItemIn(BaseModel):
     name: str = Field(min_length=1, max_length=200)
 
