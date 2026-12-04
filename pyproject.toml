@@ -1,5 +1,5 @@
 [project]
-name = "hello"
+name = "demo-agent"
 version = "0.1.0"
 description = "Application d'exemple de la plateforme (modèle app-template)"
 requires-python = ">=3.14,<3.15"

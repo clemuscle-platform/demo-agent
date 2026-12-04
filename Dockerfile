@@ -20,7 +20,7 @@ COPY migrations ./migrations
 
 FROM python:3.14.10-slim-trixie
 ARG APP_VERSION=dev
-LABEL org.opencontainers.image.source="https://github.com/clemuscle-platform/hello" \
+LABEL org.opencontainers.image.source="https://github.com/clemuscle-platform/demo-agent" \
       org.opencontainers.image.version="${APP_VERSION}"
 # Correctifs de sécurité de l'OS de base, puis retrait de pip/setuptools (inutiles à l'exécution,
 # et porteurs de dépendances vendorisées vulnérables). L'application tourne dans /app/.venv.

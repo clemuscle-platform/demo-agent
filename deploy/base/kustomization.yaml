@@ -29,7 +29,7 @@ configMapGenerator:
         platform.io/slo: "true"
 images:
   - name: app-image
-    newName: ghcr.io/clemuscle-platform/hello
+    newName: ghcr.io/clemuscle-platform/demo-agent
     newTag: dev
 # BEGIN modules (géré par scripts/modules.py)
 components: []

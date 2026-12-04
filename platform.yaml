@@ -1,6 +1,6 @@
 # Déclaration de l'application pour la plateforme. Source de vérité des modules activés :
 # après modification, lancer « make modules » (met à jour deploy/), la CI vérifie la cohérence.
-name: hello
+name: demo-agent
 # web : pages + API ; api : API JSON seule ; static : site statique (Dockerfile.static)
 kind: web
 modules:
